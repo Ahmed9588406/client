@@ -16,8 +16,8 @@ A React Native app for browsing and playing YouTube videos.
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/Ahmed/MyVideoApp.git
-   cd MyVideoApp
+   https://github.com/Ahmed9588406/client.git
+   cd client
    ```
 
 2. **Install dependencies**
